@@ -1,78 +1,78 @@
 {
   "LetsGetProxy": {
-    "zeros": 16,
-    "last_zero": "2026-12-31"
+    "zeros": 17,
+    "last_zero": "2027-01-02"
   },
   "DailyV2RY": {
-    "zeros": 16,
-    "last_zero": "2026-12-31"
+    "zeros": 17,
+    "last_zero": "2027-01-02"
   },
   "freev2rayssr": {
-    "zeros": 16,
-    "last_zero": "2026-12-31"
+    "zeros": 17,
+    "last_zero": "2027-01-02"
   },
   "frev2rayng": {
-    "zeros": 16,
-    "last_zero": "2026-12-31"
+    "zeros": 17,
+    "last_zero": "2027-01-02"
   },
   "V2rayN_Free": {
-    "zeros": 16,
-    "last_zero": "2026-12-31"
+    "zeros": 17,
+    "last_zero": "2027-01-02"
   },
   "v2rayng_org": {
-    "zeros": 16,
-    "last_zero": "2026-12-31"
+    "zeros": 17,
+    "last_zero": "2027-01-02"
   },
   "v2RayChannel": {
-    "zeros": 16,
-    "last_zero": "2026-12-31"
+    "zeros": 17,
+    "last_zero": "2027-01-02"
   },
   "V2Ray_FreedomIran": {
-    "zeros": 16,
-    "last_zero": "2026-12-31"
+    "zeros": 17,
+    "last_zero": "2027-01-02"
   },
   "V2RAY_NEW": {
-    "zeros": 16,
-    "last_zero": "2026-12-31"
+    "zeros": 17,
+    "last_zero": "2027-01-02"
   },
   "V2RayOxygen": {
-    "zeros": 16,
-    "last_zero": "2026-12-31"
+    "zeros": 17,
+    "last_zero": "2027-01-02"
   },
   "vmess_vless_v2rayng": {
-    "zeros": 16,
-    "last_zero": "2026-12-31"
+    "zeros": 17,
+    "last_zero": "2027-01-02"
   },
   "vmessiran": {
-    "zeros": 16,
-    "last_zero": "2026-12-31"
-  },
-  "ShadowSocks_s": {
-    "zeros": 16,
-    "last_zero": "2026-12-31"
+    "zeros": 17,
+    "last_zero": "2027-01-02"
   },
   "config_v2ray": {
-    "zeros": 16,
-    "last_zero": "2026-12-31"
+    "zeros": 17,
+    "last_zero": "2027-01-02"
   },
   "foxrayiran": {
-    "zeros": 16,
-    "last_zero": "2026-12-31"
+    "zeros": 17,
+    "last_zero": "2027-01-02"
   },
   "God_CONFIG": {
-    "zeros": 16,
-    "last_zero": "2026-12-31"
+    "zeros": 17,
+    "last_zero": "2027-01-02"
   },
   "VPN_443": {
-    "zeros": 16,
-    "last_zero": "2026-12-31"
+    "zeros": 17,
+    "last_zero": "2027-01-02"
   },
   "VPNCUSTOMIZE": {
-    "zeros": 16,
-    "last_zero": "2026-12-31"
+    "zeros": 17,
+    "last_zero": "2027-01-02"
   },
   "FOX_VPN66": {
     "zeros": 7,
     "last_zero": "2026-12-26"
+  },
+  "ServerNett": {
+    "zeros": 1,
+    "last_zero": "2027-01-02"
   }
 }
